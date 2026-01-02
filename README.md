@@ -1,1 +1,2 @@
-# El-empleo-de-aviones-y-helic-pteros-en-la-agricultura
+# El-empleo-de-aviones-y-helicópteros-en-la-agricultura
+Si bien en las máquinas agrícolas terrestres se ha logrado un grado de eficiencia sorprendente, que llega a cubrir prácticamente todas las operaciones de preparación, cultivo, recolección y tratamiento y manipuleo post cosecha, en los últimos tiempos la incorporación de aviones y helicópteros especialmente diseñados ha producido una fase asombrosa en la revolución agrícola.
